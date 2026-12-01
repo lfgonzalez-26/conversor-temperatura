@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.ConversorController">
+   <children>
+      <VBox alignment="CENTER" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #0998df;">
+         <children>
+            <Label text="Grados a convertir:">
+               <font>
+                  <Font size="36.0" />
+               </font>
+            </Label>
+            <Separator orientation="VERTICAL" prefHeight="50.0" prefWidth="600.0" visible="false" />
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <VBox alignment="CENTER" prefHeight="143.0" prefWidth="150.0">
+                     <children>
+                        <Label text="Grados a centígrados">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                           <opaqueInsets>
+                              <Insets />
+                           </opaqueInsets>
+                        </Label>
+                        <Separator orientation="VERTICAL" prefHeight="12.0" prefWidth="10.0" visible="false" />
+                        <TextField fx:id="centigrados" />
+                     </children>
+                  </VBox>
+                  <Separator prefHeight="5.0" prefWidth="25.0" visible="false" />
+                  <ImageView fitHeight="100.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../assets/arrows.png" />
+                     </image>
+                  </ImageView>
+                  <Separator layoutX="210.0" layoutY="59.0" prefHeight="10.0" prefWidth="25.0" visible="false" />
+                  <VBox alignment="CENTER" layoutX="10.0" layoutY="10.0" prefHeight="148.0" prefWidth="150.0">
+                     <children>
+                        <Label text="Grados a fahrenheit">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Label>
+                        <Separator orientation="VERTICAL" prefHeight="10.0" prefWidth="0.0" visible="false" />
+                        <TextField fx:id="fahrenheit" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#calcular" styleClass="continue-btn" stylesheets="@../css/styles.css" text="Calcular">
+                     <font>
+                        <Font size="18.0" />
+                     </font></Button>
+                  <Separator prefHeight="25.0" prefWidth="50.0" visible="false" />
+                  <Button mnemonicParsing="false" onAction="#salir" styleClass="continue-btn" stylesheets="@../css/styles.css" text="Salir">
+                     <font>
+                        <Font size="18.0" />
+                     </font></Button>
+               </children>
+            </HBox>
+         </children></VBox>
+   </children>
+</AnchorPane>

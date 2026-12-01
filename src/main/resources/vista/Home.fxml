@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.HomeController">
+   <children>
+      <VBox alignment="CENTER" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #0998df;" stylesheets="@../css/styles.css">
+         <children>
+            <ImageView fitHeight="68.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../assets/maxresdefault.jpg" />
+               </image>
+            </ImageView>
+            <Separator orientation="VERTICAL" prefHeight="25.0" prefWidth="600.0" visible="false" />
+            <Label text="CONVERSOR DE TEMPERATURAS">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <Separator layoutX="10.0" layoutY="214.0" orientation="VERTICAL" prefHeight="50.0" prefWidth="600.0" visible="false" />
+            <Label layoutX="178.0" layoutY="236.0" text="Bienvenido, presiona para continuar">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <Separator layoutX="10.0" layoutY="239.0" orientation="VERTICAL" prefHeight="50.0" prefWidth="600.0" visible="false" />
+            <Button mnemonicParsing="false" onAction="#irAConversor" styleClass="continue-btn" stylesheets="@../css/styles.css" text="CONTINUAR">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
